@@ -1,7 +1,5 @@
 <!-- Hi skid <3 -->
 
-<h2 align="center"><img src="https://s8.gifyu.com/images/979447220829032478.gif" height="25px"> MW-Project<a href="https://t.me/maswayvpn"></a></h2>
-
 <p align="center">
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=mymaswayvpn&label=Profile%20views&color=09476f&style=flat" alt="mymaswayvpn" /> </p>
